@@ -1,0 +1,8 @@
+{
+  "_comment": "Add this object to the 'agents.list' array in ~/.openclaw/openclaw.json",
+  "id": "vault-processor",
+  "workspace": "/home/dev/.openclaw/workspace-vault-processor",
+  "model": {
+    "primary": "vllm/openai/gpt-oss-120b"
+  }
+}

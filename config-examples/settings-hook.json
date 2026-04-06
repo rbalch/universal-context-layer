@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.nix-vault/bin/dump-session.sh",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

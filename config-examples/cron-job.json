@@ -1,0 +1,23 @@
+{
+  "_comment": "Reference for 'openclaw cron add'. See README for the CLI command.",
+  "agentId": "vault-processor",
+  "name": "Process vault inbox",
+  "enabled": true,
+  "schedule": {
+    "kind": "cron",
+    "expr": "0 */3 * * *"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Check ~/.nix-vault/inbox/ for new session dumps. Process any you find — extract patterns, file them, clean up. If you found anything notable, summarize it. If inbox is empty or nothing notable, say 'Nothing notable.'",
+    "timeoutSeconds": 120
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "slack",
+    "to": "channel:C0AL23KE1DZ",
+    "bestEffort": true
+  }
+}
